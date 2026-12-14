@@ -1,0 +1,9 @@
+# Secrets - never commit your HuggingChat session cookie
+cookies.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
